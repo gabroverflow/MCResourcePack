@@ -24,4 +24,4 @@ git add -A && git commit -m "..." && git push
 Depois, no servidor, atualize `resource-pack-sha1` no `server.properties` com o novo sha1 e reinicie (`systemctl restart minecraft`). Sem trocar o sha1, os clientes continuam usando a versão em cache.
 
 URL usada no servidor:
-`https://raw.githubusercontent.com/<usuario>/MCResourcePack/main/server-pack.zip`
+`https://raw.githubusercontent.com/gabroverflow/MCResourcePack/main/server-pack.zip`
